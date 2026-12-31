@@ -1,0 +1,348 @@
+{
+  "satoshidice_source_url": "https://bitcointalk.org/index.php?topic=77870.0",
+  "null_counts": {
+    "transactions.csv": {
+      "timestamp": 0,
+      "blockId": 0,
+      "txId": 0,
+      "isCoinbase": 0,
+      "fee": 0
+    },
+    "inputs.csv": {
+      "txId": 0,
+      "prevTxId": 0,
+      "prevTxpos": 0
+    },
+    "outputs.csv": {
+      "txId": 0,
+      "position": 0,
+      "addressId": 0,
+      "amount": 0,
+      "scripttype": 0
+    },
+    "mapAddr2Ids8708820.csv": {
+      "hash": 0,
+      "addressId": 0
+    },
+    "satoshiDiceInfos.tsv": {
+      "Name": 0,
+      "Address": 0,
+      "WinOdds": 0,
+      "PriceMultiplier": 0,
+      "HousePercentage": 0,
+      "ExpectReturn": 0,
+      "MinimumBet": 0,
+      "MaximumBet": 0
+    }
+  },
+  "null_rates": {
+    "transactions_sample_null_rate": {
+      "timestamp": 0.0,
+      "blockId": 0.0,
+      "txId": 0.0,
+      "isCoinbase": 0.0,
+      "fee": 0.0
+    },
+    "inputs_sample_null_rate": {
+      "txId": 0.0,
+      "prevTxId": 0.0,
+      "prevTxpos": 0.0
+    },
+    "outputs_sample_null_rate": {
+      "txId": 0.0,
+      "position": 0.0,
+      "addressId": 0.0,
+      "amount": 0.0,
+      "scripttype": 0.0
+    },
+    "mapping_sample_null_rate": {
+      "hash": 0.0,
+      "addressId": 0.0
+    },
+    "satoshidice_sample_null_rate": {
+      "Name": 0.0,
+      "Address": 0.0,
+      "WinOdds": 0.0,
+      "PriceMultiplier": 0.0,
+      "HousePercentage": 0.0,
+      "ExpectReturn": 0.0,
+      "MinimumBet": 0.0,
+      "MaximumBet": 0.0
+    }
+  },
+  "primary_key_duplicates": {
+    "transactions_txId": 2,
+    "mapping_addressId": 0,
+    "mapping_hash": 0
+  },
+  "regex_validation": {
+    "vanity_1dice_pattern": "^1dice[1-9A-HJ-NP-Za-km-z]+$",
+    "satoshidice_tsv_total": 27,
+    "satoshidice_tsv_valid": 27,
+    "satoshidice_tsv_invalid_addresses": [],
+    "script0_placeholder_pattern": "^#\\d+$",
+    "mapping_script0_count": 5906,
+    "mapping_script0_pct": 0.0678,
+    "mapping_script0_examples": [
+      {
+        "hash": "#0",
+        "addressId": 1757441
+      },
+      {
+        "hash": "#1",
+        "addressId": 2391403
+      },
+      {
+        "hash": "#2",
+        "addressId": 2391405
+      },
+      {
+        "hash": "#3",
+        "addressId": 2391407
+      },
+      {
+        "hash": "#4",
+        "addressId": 2391410
+      }
+    ],
+    "extra_1dice_addresses_in_mapping_not_in_tsv": {
+      "count": 18,
+      "examples": [
+        {
+          "hash": "1dice7smqKmQuSvGCwCVUKbkgqGis3M2v",
+          "addressId": 3525216
+        },
+        {
+          "hash": "1dice7BHASA8gmz5dPc96XRgcjZyqnGtF",
+          "addressId": 3526568
+        },
+        {
+          "hash": "1dicecKBZ2GPt4PjpRwsEEYkCqzuFFn5u",
+          "addressId": 4883003
+        },
+        {
+          "hash": "1dicePT2t7fxuynyAQAZLkUpPqFW7986Z",
+          "addressId": 4888841
+        },
+        {
+          "hash": "1dicePC9pjKPgvxm7XH8gjhqwxYMtWx2a",
+          "addressId": 4900246
+        },
+        {
+          "hash": "1dicefVGTnPpNjsf18znweJRucQjpmKmY",
+          "addressId": 4912339
+        },
+        {
+          "hash": "1diceZcAHDw6p8DARm1639oxFB8n1MDE2",
+          "addressId": 4918513
+        },
+        {
+          "hash": "1diceRnZQdTQcgnVV8dbwdZsBUUxFKHDj",
+          "addressId": 4926293
+        },
+        {
+          "hash": "1dicezcqmVtSYuqcZPCt175EmHgJxZhDU",
+          "addressId": 4926403
+        },
+        {
+          "hash": "1diceYhDvDe42DjkGotU1fiv6Qc2zSVnk",
+          "addressId": 4932255
+        }
+      ]
+    }
+  },
+  "outer_merge_satoshidice_vs_mapping": {
+    "indicator_counts": {
+      "right_only": 8708794,
+      "both": 27,
+      "left_only": 0
+    },
+    "matched_count": 27,
+    "unmatched_count": 0,
+    "matched_addresses": [
+      {
+        "Name": "lessthan 2",
+        "Address": "1dice1Qf4Br5EYjj9rnHWqgMVYnQWehYG",
+        "addressId": 3557467
+      },
+      {
+        "Name": "lessthan 1",
+        "Address": "1dice1e6pdhLzzWQq7yMidf6j8eAg7pkY",
+        "addressId": 3525858
+      },
+      {
+        "Name": "lessthan 16",
+        "Address": "1dice2WmRTLf1dEk4HH3Xs8LDuXzaHEQU",
+        "addressId": 3526418
+      },
+      {
+        "Name": "lessthan 4",
+        "Address": "1dice2pxmRZrtqBVzixvWnxsMa7wN2GCK",
+        "addressId": 3542581
+      },
+      {
+        "Name": "lessthan 8",
+        "Address": "1dice2vQoUkQwDMbfDACM1xz6svEXdhYb",
+        "addressId": 3534955
+      },
+      {
+        "Name": "lessthan 32",
+        "Address": "1dice2xkjAAiphomEJA5NoowpuJ18HT1s",
+        "addressId": 3523985
+      },
+      {
+        "Name": "lessthan 64",
+        "Address": "1dice2zdoxQHpGRNaAWiqbK82FQhr4fb5",
+        "addressId": 3524641
+      },
+      {
+        "Name": "lessthan 128",
+        "Address": "1dice37EemX64oHssTreXEFT3DXtZxVXK",
+        "addressId": 3524166
+      },
+      {
+        "Name": "lessthan 256",
+        "Address": "1dice3jkpTvevsohA4Np1yP4uKzG1SRLv",
+        "addressId": 3552405
+      },
+      {
+        "Name": "lessthan 512",
+        "Address": "1dice4J1mFEvVuFqD14HzdViHFGi9h4Pp",
+        "addressId": 3545893
+      },
+      {
+        "Name": "lessthan 1000",
+        "Address": "1dice5wwEZT2u6ESAdUGG6MHgCpbQqZiy",
+        "addressId": 3526385
+      },
+      {
+        "Name": "lessthan 1500",
+        "Address": "1dice61SNWEKWdA8LN6G44ewsiQfuCvge",
+        "addressId": 3577280
+      },
+      {
+        "Name": "lessthan 2000",
+        "Address": "1dice6DPtUMBpWgv8i4pG8HMjXv9qDJWN",
+        "addressId": 3517234
+      },
+      {
+        "Name": "lessthan 4000",
+        "Address": "1dice6GV5Rz2iaifPvX7RMjfhaNPC8SXH",
+        "addressId": 3541441
+      },
+      {
+        "Name": "lessthan 8000",
+        "Address": "1dice6YgEVBf88erBFra9BHf6ZMoyvG88",
+        "addressId": 3525822
+      },
+      {
+        "Name": "lessthan 3000",
+        "Address": "1dice6gJgPDYz8PLQyJb8cgPBnmWqCSuF",
+        "addressId": 3572642
+      },
+      {
+        "Name": "lessthan 6000",
+        "Address": "1dice6wBxymYi3t94heUAG6MpG5eceLG1",
+        "addressId": 3532515
+      },
+      {
+        "Name": "lessthan 12000",
+        "Address": "1dice7EYzJag7SxkdKXLr8Jn14WUb3Cf1",
+        "addressId": 3535501
+      },
+      {
+        "Name": "lessthan 24000",
+        "Address": "1dice7W2AicHosf5EL3GFDUVga7TgtPFn",
+        "addressId": 3524243
+      },
+      {
+        "Name": "lessthan 16000",
+        "Address": "1dice7fUkz5h4z2wPc1wLMPWgB5mDwKDx",
+        "addressId": 3534212
+      },
+      {
+        "Name": "lessthan 32000",
+        "Address": "1dice8EMZmqKvrGE4Qc9bUFf9PX3xaYDp",
+        "addressId": 3524394
+      },
+      {
+        "Name": "lessthan 32768",
+        "Address": "1dice97ECuByXAvqXpaYzSaQuPVvrtmz6",
+        "addressId": 3517636
+      },
+      {
+        "Name": "lessthan 64000",
+        "Address": "1dice9wVtrKZTBbAZqz1XiTmboYyvpD3t",
+        "addressId": 3521428
+      },
+      {
+        "Name": "lessthan 48000",
+        "Address": "1dice9wcMu5hLF4g81u8nioL5mmSHTApw",
+        "addressId": 3517367
+      },
+      {
+        "Name": "lessthan 60000",
+        "Address": "1diceDCd27Cc22HV3qPNZKwGnZ8QwhLTc",
+        "addressId": 5028176
+      },
+      {
+        "Name": "lessthan 52000",
+        "Address": "1dicec9k7KpmQaA8Uc8aCCxfWnwEWzpXE",
+        "addressId": 5029468
+      },
+      {
+        "Name": "lessthan 56000",
+        "Address": "1dicegEArYHgbwQZhvr5G9Ah2s7SFuW1y",
+        "addressId": 5028570
+      }
+    ],
+    "unmatched_addresses": []
+  },
+  "edge_cases": {
+    "bets": {
+      "total_bet_outputs": 2363985,
+      "unique_bet_txIds": 1965817,
+      "multi_1dice_tx_count": 131154,
+      "multi_1dice_output_count": 529322,
+      "multi_1dice_same_addr_tx": 328,
+      "multi_1dice_diff_addr_tx": 130826,
+      "max_1dice_outputs_in_single_tx": 228,
+      "below_minimum_bet": 359402,
+      "above_maximum_bet": 1059,
+      "zero_amount_bets": 3
+    },
+    "bet_payouts": {
+      "total_matched_spent_utxos": 2349938,
+      "unspent_1dice_utxos_at_cutoff": 14047,
+      "duplicate_utxo_spends": 0,
+      "delta_blocks_zero_count": 1943206,
+      "delta_blocks_negative_count": 0,
+      "delta_seconds_negative_count": 13340,
+      "delta_seconds_min": -4551,
+      "payout_single_input_count": 1074185,
+      "payout_multi_input_count": 1275753,
+      "payout_batched_bets_count": 0,
+      "payout_category_counts": {
+        "symbolic_1sat_loss": 947390,
+        "win_payout": 935223,
+        "loss_signal_small": 415727,
+        "no_return_sweep_or_other": 35669,
+        "win_or_refund_near_bet": 15929
+      }
+    },
+    "simple_bets": {
+      "top_1dice_address": "1dice8EMZmqKvrGE4Qc9bUFf9PX3xaYDp",
+      "top_1dice_name": "lessthan 32000",
+      "top_1dice_addressId": 3524394,
+      "top_1dice_unique_txs": 810212,
+      "top_1dice_total_outputs": 810885,
+      "funnel_1_input": 568093,
+      "funnel_2_outputs": 735159,
+      "funnel_1_in_and_2_out": 526839,
+      "degenerate_both_1dice_excluded": 5,
+      "final_simple_bets_count": 526834,
+      "unique_change_addresses": 397206,
+      "change_script0_placeholder_count": 0
+    }
+  }
+}

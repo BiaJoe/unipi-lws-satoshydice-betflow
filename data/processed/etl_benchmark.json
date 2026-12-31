@@ -1,0 +1,298 @@
+{
+  "tables": {
+    "transactions.csv": {
+      "file": "transactions.csv",
+      "rows": 10572829,
+      "cols_naive": 5,
+      "cols_optimized": 5,
+      "dropped_columns": [],
+      "time_naive_sec": 0.552,
+      "time_optimized_read_sec": 0.358,
+      "time_optimized_total_sec": 0.433,
+      "speedup_read_x": 1.54,
+      "speedup_total_x": 1.27,
+      "ram_naive_mb": 403.32,
+      "ram_optimized_mb": 211.74,
+      "ram_saved_mb": 191.58,
+      "ram_saved_pct": 47.5,
+      "dtypes_naive": {
+        "timestamp": "int64",
+        "blockId": "int64",
+        "txId": "int64",
+        "isCoinbase": "int64",
+        "fee": "int64"
+      },
+      "dtypes_optimized": {
+        "timestamp": "int32",
+        "blockId": "int32",
+        "txId": "int32",
+        "isCoinbase": "int8",
+        "fee": "int64"
+      },
+      "downcast_validation_iinfo": {
+        "timestamp": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 1231006505,
+          "max": 1356997957,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 80.66,
+          "mb_after": 40.33
+        },
+        "blockId": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 0,
+          "max": 214562,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 80.66,
+          "mb_after": 40.33
+        },
+        "txId": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 0,
+          "max": 10572826,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 80.66,
+          "mb_after": 40.33
+        },
+        "isCoinbase": {
+          "old_dtype": "int64",
+          "new_dtype": "int8",
+          "min": 0,
+          "max": 1,
+          "iinfo_min": -128,
+          "iinfo_max": 127,
+          "mb_before": 80.66,
+          "mb_after": 10.08
+        },
+        "fee": {
+          "old_dtype": "int64",
+          "new_dtype": "int64",
+          "min": 0,
+          "max": 17179869184,
+          "iinfo_min": -9223372036854775808,
+          "iinfo_max": 9223372036854775807,
+          "mb_before": 80.66,
+          "mb_after": 80.66
+        }
+      },
+      "category_diagnostics": {}
+    },
+    "inputs.csv": {
+      "file": "inputs.csv",
+      "rows": 21378770,
+      "cols_naive": 3,
+      "cols_optimized": 3,
+      "dropped_columns": [],
+      "time_naive_sec": 0.799,
+      "time_optimized_read_sec": 0.448,
+      "time_optimized_total_sec": 0.632,
+      "speedup_read_x": 1.78,
+      "speedup_total_x": 1.26,
+      "ram_naive_mb": 489.32,
+      "ram_optimized_mb": 203.88,
+      "ram_saved_mb": 285.44,
+      "ram_saved_pct": 58.33,
+      "dtypes_naive": {
+        "txId": "int64",
+        "prevTxId": "int64",
+        "prevTxpos": "int64"
+      },
+      "dtypes_optimized": {
+        "txId": "int32",
+        "prevTxId": "int32",
+        "prevTxpos": "int16"
+      },
+      "downcast_validation_iinfo": {
+        "txId": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 171,
+          "max": 10572826,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 163.11,
+          "mb_after": 81.55
+        },
+        "prevTxId": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 9,
+          "max": 10572820,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 163.11,
+          "mb_after": 81.55
+        },
+        "prevTxpos": {
+          "old_dtype": "int64",
+          "new_dtype": "int16",
+          "min": 0,
+          "max": 2792,
+          "iinfo_min": -32768,
+          "iinfo_max": 32767,
+          "mb_before": 163.11,
+          "mb_after": 40.78
+        }
+      },
+      "category_diagnostics": {}
+    },
+    "outputs.csv": {
+      "file": "outputs.csv",
+      "rows": 24613799,
+      "cols_naive": 5,
+      "cols_optimized": 4,
+      "dropped_columns": [
+        "scripttype"
+      ],
+      "time_naive_sec": 1.707,
+      "time_optimized_read_sec": 0.731,
+      "time_optimized_total_sec": 0.866,
+      "speedup_read_x": 2.34,
+      "speedup_total_x": 1.97,
+      "ram_naive_mb": 938.94,
+      "ram_optimized_mb": 422.52,
+      "ram_saved_mb": 516.42,
+      "ram_saved_pct": 55.0,
+      "dtypes_naive": {
+        "txId": "int64",
+        "position": "int64",
+        "addressId": "int64",
+        "amount": "int64",
+        "scripttype": "int64"
+      },
+      "dtypes_optimized": {
+        "txId": "int32",
+        "position": "int16",
+        "addressId": "int32",
+        "amount": "int64"
+      },
+      "downcast_validation_iinfo": {
+        "txId": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 0,
+          "max": 10572826,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 187.79,
+          "mb_after": 93.89
+        },
+        "position": {
+          "old_dtype": "int64",
+          "new_dtype": "int16",
+          "min": 0,
+          "max": 2792,
+          "iinfo_min": -32768,
+          "iinfo_max": 32767,
+          "mb_before": 187.79,
+          "mb_after": 46.95
+        },
+        "addressId": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 0,
+          "max": 8708820,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 187.79,
+          "mb_after": 93.89
+        },
+        "amount": {
+          "old_dtype": "int64",
+          "new_dtype": "int64",
+          "min": 0,
+          "max": 50000000000000,
+          "iinfo_min": -9223372036854775808,
+          "iinfo_max": 9223372036854775807,
+          "mb_before": 187.79,
+          "mb_after": 187.79
+        }
+      },
+      "category_diagnostics": {}
+    },
+    "mapAddr2Ids8708820.csv": {
+      "file": "mapAddr2Ids8708820.csv",
+      "rows": 8708821,
+      "cols_naive": 2,
+      "cols_optimized": 2,
+      "dropped_columns": [],
+      "time_naive_sec": 0.651,
+      "time_optimized_read_sec": 0.129,
+      "time_optimized_total_sec": 0.15,
+      "speedup_read_x": 5.05,
+      "speedup_total_x": 4.35,
+      "ram_naive_mb": 414.76,
+      "ram_optimized_mb": 381.54,
+      "ram_saved_mb": 33.22,
+      "ram_saved_pct": 8.01,
+      "dtypes_naive": {
+        "hash": "str",
+        "addressId": "int64"
+      },
+      "dtypes_optimized": {
+        "hash": "str",
+        "addressId": "int32"
+      },
+      "downcast_validation_iinfo": {
+        "addressId": {
+          "old_dtype": "int64",
+          "new_dtype": "int32",
+          "min": 0,
+          "max": 8708820,
+          "iinfo_min": -2147483648,
+          "iinfo_max": 2147483647,
+          "mb_before": 66.44,
+          "mb_after": 33.22
+        }
+      },
+      "category_diagnostics": {
+        "hash": {
+          "count": 8708821,
+          "nunique": 8708821,
+          "repetition_ratio": 1.0,
+          "recommended_category": false
+        }
+      }
+    }
+  },
+  "summary_4_bitcoin_csvs": {
+    "total_ram_naive_mb": 2246.34,
+    "total_ram_optimized_mb": 1219.68,
+    "total_ram_saved_mb": 1026.66,
+    "total_ram_saved_pct": 45.7,
+    "total_time_naive_sec": 3.709,
+    "total_time_optimized_read_sec": 1.666,
+    "total_time_optimized_total_sec": 2.081,
+    "overall_speedup_read_x": 2.23,
+    "overall_speedup_total_x": 1.78
+  },
+  "category_optimization_bets": {
+    "columns_converted": [
+      "Name",
+      "Address"
+    ],
+    "repetition_diagnostics": {
+      "Name": {
+        "count": 2363985,
+        "nunique": 27,
+        "repetition_ratio": 87555.0
+      },
+      "Address": {
+        "count": 2363985,
+        "nunique": 27,
+        "repetition_ratio": 87555.0
+      }
+    },
+    "ram_before_mb": 371.72,
+    "ram_after_mb": 234.47,
+    "ram_saved_mb": 137.25,
+    "ram_saved_pct": 36.92
+  },
+  "total_etl_pipeline_sec": 35.19
+}
